@@ -1,0 +1,1754 @@
+[
+  {
+    "path": "capabilities/classification/guide.ipynb",
+    "title": "Classification with Claude",
+    "description": "Build classification systems with Claude using RAG and chain-of-thought for insurance tickets.",
+    "categories": [
+      "RAG & Retrieval"
+    ],
+    "authors": [
+      "Garvan Doyle"
+    ],
+    "date": "2024-05-19",
+    "registered": true,
+    "cells": 35,
+    "code": 16,
+    "sha256": "18a862acace5c0e0c13e024dc17bad5939cf159baf5c28b6d9b096e1b2f73b39"
+  },
+  {
+    "path": "capabilities/content_moderation/guide.ipynb",
+    "title": "Content policy enforcement with Claude",
+    "description": "Compile a written content policy into deterministic JSON rules, extract typed fields from text and images, and produce auditable verdicts from a rule engine that never calls a model.",
+    "categories": [
+      "Agent Patterns",
+      "Tools",
+      "Multimodal"
+    ],
+    "authors": [
+      "Aravind Singirikonda"
+    ],
+    "date": "2026-08-13",
+    "registered": true,
+    "cells": 37,
+    "code": 15,
+    "sha256": "4a932b6b64713afe769d7a81e897d03781102c655342f294f1f25a7548adb836"
+  },
+  {
+    "path": "capabilities/contextual-embeddings/guide.ipynb",
+    "title": "Enhancing RAG with contextual retrieval",
+    "description": "Improve RAG accuracy by adding context to chunks before embedding with prompt caching.",
+    "categories": [
+      "RAG & Retrieval"
+    ],
+    "authors": [
+      "Anthropic"
+    ],
+    "date": "2024-09-13",
+    "registered": true,
+    "cells": 33,
+    "code": 15,
+    "sha256": "c1d17d871e126e831b39de9271516c791a770d46b58ec6d295641f11e46700b1"
+  },
+  {
+    "path": "capabilities/knowledge_graph/guide.ipynb",
+    "title": "Knowledge graph construction with Claude",
+    "description": "Build knowledge graphs from unstructured text using Claude for entity extraction, relation mining, deduplication, and multi-hop graph querying.",
+    "categories": [
+      "RAG & Retrieval",
+      "Tools"
+    ],
+    "authors": [
+      "Anthropic"
+    ],
+    "date": "2026-03-23",
+    "registered": true,
+    "cells": 31,
+    "code": 15,
+    "sha256": "7e6978a4561266303de038f100d34e38c285abbe8bf962971d5cd45ed8d13c82"
+  },
+  {
+    "path": "capabilities/retrieval_augmented_generation/guide.ipynb",
+    "title": "Retrieval augmented generation",
+    "description": "Build and optimize RAG systems with Claude using summary indexing and reranking techniques.",
+    "categories": [
+      "RAG & Retrieval"
+    ],
+    "authors": [
+      "Anthropic"
+    ],
+    "date": "2024-07-02",
+    "registered": true,
+    "cells": 36,
+    "code": 19,
+    "sha256": "b9b0be20263142b33f649fb4ea11abe0d9a624947267e6d809a79a68b060d0e6"
+  },
+  {
+    "path": "capabilities/summarization/guide.ipynb",
+    "title": "Summarization with Claude",
+    "description": "Comprehensive guide to summarizing legal documents with evaluation and advanced techniques.",
+    "categories": [
+      "RAG & Retrieval",
+      "Responses"
+    ],
+    "authors": [
+      "Alexander Bricken"
+    ],
+    "date": "2024-08-07",
+    "registered": true,
+    "cells": 33,
+    "code": 16,
+    "sha256": "8e19f607e65787038f5e0be6db71c3c2e166aa97259f24992d1cd02a6b3c5b43"
+  },
+  {
+    "path": "capabilities/text_to_sql/guide.ipynb",
+    "title": "Text to SQL with Claude",
+    "description": "Convert natural language queries to SQL using RAG, chain-of-thought, and self-improvement techniques.",
+    "categories": [
+      "RAG & Retrieval"
+    ],
+    "authors": [
+      "Mahesh Murag"
+    ],
+    "date": "2024-09-23",
+    "registered": true,
+    "cells": 36,
+    "code": 15,
+    "sha256": "8e722a94ecf776b2b5e3f9deb870f026a3c2383710baa97441ca504f529cf661"
+  },
+  {
+    "path": "claude_agent_sdk/00_The_one_liner_research_agent.ipynb",
+    "title": "The one-liner research agent",
+    "description": "Build a research agent using Claude Code SDK with WebSearch for autonomous research.",
+    "categories": [
+      "Claude Agent SDK",
+      "Agent Patterns"
+    ],
+    "authors": [
+      "Rodrigo Olivares",
+      "Jiri De Jonghe"
+    ],
+    "date": "2025-09-12",
+    "registered": true,
+    "cells": 23,
+    "code": 10,
+    "sha256": "fc634cb706e677408899584fda4bb4b75e2938fd497c51aad719934fe3b5604a"
+  },
+  {
+    "path": "claude_agent_sdk/01_The_chief_of_staff_agent.ipynb",
+    "title": "The chief of staff agent",
+    "description": "Build multi-agent systems with subagents, hooks, output styles, and plan mode features.",
+    "categories": [
+      "Claude Agent SDK",
+      "Agent Patterns"
+    ],
+    "authors": [
+      "Rodrigo Olivares",
+      "Jiri De Jonghe"
+    ],
+    "date": "2025-09-12",
+    "registered": true,
+    "cells": 37,
+    "code": 19,
+    "sha256": "03ab849d421a4128abb64a0fa4ecb52f3a945bc96b3e3ba89155fee3eb0c5f4e"
+  },
+  {
+    "path": "claude_agent_sdk/02_The_observability_agent.ipynb",
+    "title": "The observability agent",
+    "description": "Connect agents to external systems via MCP servers for GitHub monitoring and CI workflows.",
+    "categories": [
+      "Claude Agent SDK",
+      "Agent Patterns"
+    ],
+    "authors": [
+      "Rodrigo Olivares",
+      "Jiri De Jonghe"
+    ],
+    "date": "2025-09-12",
+    "registered": true,
+    "cells": 24,
+    "code": 14,
+    "sha256": "48e638aaac678f1303351f309d5c94066600e10746ddfb0f0034c116037af9ba"
+  },
+  {
+    "path": "claude_agent_sdk/03_The_site_reliability_agent.ipynb",
+    "title": "The site reliability agent",
+    "description": "Build an incident response agent with read-write MCP tools for autonomous diagnosis, remediation, and post-mortem documentation.",
+    "categories": [
+      "Claude Agent SDK",
+      "Agent Patterns"
+    ],
+    "authors": [
+      "Ben Lehrburger",
+      "Isabella He"
+    ],
+    "date": "2026-02-16",
+    "registered": true,
+    "cells": 44,
+    "code": 19,
+    "sha256": "5c2096088fdbe2ed4cb245915e1d1737bb9a4163b141507a483ba5ac3efa740d"
+  },
+  {
+    "path": "claude_agent_sdk/04_migrating_from_openai_agents_sdk.ipynb",
+    "title": "Migrating from the OpenAI Agents SDK",
+    "description": "Port an OpenAI Agents SDK app to the Claude Agent SDK, mapping each primitive (tools, guardrails, sessions, handoffs) through a single expense-approval agent example.",
+    "categories": [
+      "Claude Agent SDK",
+      "Agent Patterns"
+    ],
+    "authors": [
+      "Preston Tuggle"
+    ],
+    "date": "2026-03-09",
+    "registered": true,
+    "cells": 29,
+    "code": 13,
+    "sha256": "6c7e798857a247c062a11942b10a8f8c789439e3915f65efd9a87a16a07c96a3"
+  },
+  {
+    "path": "claude_agent_sdk/05_Building_a_session_browser.ipynb",
+    "title": "Building a session browser",
+    "description": "List, read, rename, tag, and fork Agent SDK sessions on disk to build a conversation history sidebar without writing a transcript parser.",
+    "categories": [
+      "Claude Agent SDK",
+      "Agent Patterns"
+    ],
+    "authors": [
+      "Qing Wang"
+    ],
+    "date": "2026-03-30",
+    "registered": true,
+    "cells": 30,
+    "code": 13,
+    "sha256": "9e32ad4c2a595c09358bcea43387cf7f9bf18901c6307e495b5b075f7ee4085e"
+  },
+  {
+    "path": "claude_agent_sdk/07_Hosting_the_agent.ipynb",
+    "title": "Hosting your agent",
+    "description": "Deploy the research agent from notebook 00 through three tiers of operational maturity (Docker, Modal, Kubernetes) with the same container image and HTTP interface at every tier.",
+    "categories": [
+      "Claude Agent SDK"
+    ],
+    "authors": [
+      "Kevin Tang",
+      "Anav Sharma"
+    ],
+    "date": "2026-05-22",
+    "registered": true,
+    "cells": 33,
+    "code": 14,
+    "sha256": "f198c5d38082267786fd83512ab3b3dc790f47357004deee7381e5a2f269af50"
+  },
+  {
+    "path": "claude_agent_sdk/08_Dynamic_workflows.ipynb",
+    "title": "Orchestrate subagents at scale with dynamic workflows",
+    "description": "Trigger a dynamic workflow from the Agent SDK to fact-check a report against source documents with parallel verifier and skeptic subagents.",
+    "categories": [
+      "Claude Agent SDK",
+      "Agent Patterns"
+    ],
+    "authors": [
+      "Preston Tuggle",
+      "Jimmy Chan"
+    ],
+    "date": "2026-07-22",
+    "registered": true,
+    "cells": 21,
+    "code": 8,
+    "sha256": "7f289f3c42a97142f4778f3cf843d3a8ae48e9b3cef8d4273e6460f95e24b3e1"
+  },
+  {
+    "path": "claude_agent_sdk/pr_review_crew/pr_review_crew.ipynb",
+    "title": "Unblocking Code Review with the Claude Agent SDK",
+    "description": "Build a team of agents that reviews every pull request before it takes up your engineers' scarcest resource, their attention. Each bug must be proven before an agent writes a fix, so reviewers can focus on the problems that cost them the most time and cause the biggest headaches. This notebook builds the team on the Claude Agent SDK.",
+    "categories": [
+      "Claude Agent SDK",
+      "Agent Patterns"
+    ],
+    "authors": [
+      "Omeed Mariani"
+    ],
+    "date": "2026-11-21",
+    "registered": true,
+    "cells": 31,
+    "code": 15,
+    "sha256": "46e9917c59e2c91decdc49cfcee36969b93fcdd796969b8338d2057026a68d0e"
+  },
+  {
+    "path": "claude_agent_sdk/scheduled_repository_reviewer/scheduled_repository_reviewer.ipynb",
+    "title": "Build a scheduled repository reviewer",
+    "description": "Build a scheduled, read-only review agent that resumes its session and returns schema-validated verdicts linking each review to the last.",
+    "categories": [
+      "Claude Agent SDK",
+      "Agent Patterns"
+    ],
+    "authors": [
+      "Cody Anthony"
+    ],
+    "date": "2026-08-26",
+    "registered": true,
+    "cells": 33,
+    "code": 13,
+    "sha256": "e934c1e88ae65e193a63f9bfc3c9f00b7a684c9f157cf0d6c151320ad62da54c"
+  },
+  {
+    "path": "coding/prompting_for_frontend_aesthetics.ipynb",
+    "title": "Prompting for frontend aesthetics",
+    "description": "Guide to prompting Claude for distinctive, polished frontend designs avoiding generic aesthetics.",
+    "categories": [
+      "Responses",
+      "Skills"
+    ],
+    "authors": [
+      "Prithvi Rajasekaran"
+    ],
+    "date": "2025-10-21",
+    "registered": true,
+    "cells": 14,
+    "code": 5,
+    "sha256": "9b8c1b4a16d843bd2a83a84e3687f05b3263a320bd59f8d8b903694a4c146b21"
+  },
+  {
+    "path": "cost_optimization/cost_optimization.ipynb",
+    "title": "Cost Optimization on the Claude API",
+    "description": "An eval-driven guide to running agents on frontier models at production cost, applying the Claude API's cost levers one at a time.",
+    "categories": [
+      "Agent Patterns",
+      "Evals"
+    ],
+    "authors": [
+      "Ben Lehrburger"
+    ],
+    "date": "2026-08-09",
+    "registered": true,
+    "cells": 77,
+    "code": 37,
+    "sha256": "e0a393b04645599642ba5c9b92eea9df48839907b789e4671cd20c585d5f19e8"
+  },
+  {
+    "path": "evals/agentic_search/reproduce_agentic_search_benchmarks.ipynb",
+    "title": "Reproduce Claude's agentic search benchmark scores in the Messages API",
+    "description": "Build a Messages API harness that reproduces published DeepSearchQA and BrowseComp scores, using programmatic tool calling, server-side compaction, and task budgets.",
+    "categories": [
+      "Evals",
+      "Tools"
+    ],
+    "authors": [
+      "Mengting Li"
+    ],
+    "date": "2026-06-25",
+    "registered": true,
+    "cells": 36,
+    "code": 13,
+    "sha256": "eb9e55d6005119130fbe8b557ddece13ec99ea1fb95fa834e5f09cc63ca0bb26"
+  },
+  {
+    "path": "extended_thinking/extended_thinking.ipynb",
+    "title": "Extended thinking",
+    "description": "Use Claude's extended thinking for transparent step-by-step reasoning with budget management.",
+    "categories": [
+      "Thinking"
+    ],
+    "authors": [
+      "Alex Albert"
+    ],
+    "date": "2025-02-24",
+    "registered": true,
+    "cells": 14,
+    "code": 7,
+    "sha256": "990e23d9d38a8354320604d2e9cba174693e78165dd54fb89994b94d01c474ac"
+  },
+  {
+    "path": "extended_thinking/extended_thinking_with_tool_use.ipynb",
+    "title": "Extended thinking with tool use",
+    "description": "Combine extended thinking with tools for transparent reasoning during multi-step workflows.",
+    "categories": [
+      "Thinking",
+      "Tools"
+    ],
+    "authors": [
+      "Alex Albert"
+    ],
+    "date": "2025-02-24",
+    "registered": true,
+    "cells": 11,
+    "code": 5,
+    "sha256": "99cc664f0684c2ea6e5e87cd8b4580c60b6dc31d3088f441c15ea4352c1cfb26"
+  },
+  {
+    "path": "fable_5_fallback_billing/guide.ipynb",
+    "title": "Classifier fallback and billing for Claude Fable 5",
+    "description": "Detect safety classifier blocks on Fable 5 and fall back to Opus 4.8 with server-side or SDK-based client-side fallback, including streaming behavior and the new billing changes.",
+    "categories": [
+      "Responses"
+    ],
+    "authors": [
+      "Alexander Bricken",
+      "Mahesh Murag",
+      "Mikaela Grace"
+    ],
+    "date": "2026-06-09",
+    "registered": true,
+    "cells": 18,
+    "code": 8,
+    "sha256": "f254487b5118318838889278e87434694ad6ad7a9a5b10c4af3e8c3cddd55fc2"
+  },
+  {
+    "path": "finetuning/finetuning_on_bedrock.ipynb",
+    "title": "Finetuning Claude 3 Haiku on Bedrock",
+    "description": "Step-by-step guide to finetuning Claude 3 Haiku on Amazon Bedrock for custom tasks.",
+    "categories": [
+      "Fine-Tuning"
+    ],
+    "authors": [
+      "David Hershey"
+    ],
+    "date": "2024-08-19",
+    "registered": true,
+    "cells": 17,
+    "code": 10,
+    "sha256": "e0e8481d11d70fce3e21a8fb13365482b5f91a69e22bae1d6a93f215643a75c6"
+  },
+  {
+    "path": "latency_optimization/latency_optimization.ipynb",
+    "title": "Latency Optimization on the Claude API",
+    "description": "Find the fastest agent configuration that still meets your accuracy bar by testing each of the Claude API's latency levers on a real eval.",
+    "categories": [
+      "Agent Patterns",
+      "Evals"
+    ],
+    "authors": [
+      "Ben Lehrburger",
+      "Owen Zhang"
+    ],
+    "date": "2026-11-02",
+    "registered": true,
+    "cells": 101,
+    "code": 35,
+    "sha256": "d785d1c58ee343e08ca5babe8c698a7cab1e2e4badd2d61ab58a4b0a23c784af"
+  },
+  {
+    "path": "managed_agents/CMA_agent_security_review.ipynb",
+    "title": "Review your agents' sessions for security issues with Claude",
+    "description": "Build a review system for finished agent sessions. It turns Managed Agents sessions, Messages API logs or Agent SDK logs into transcripts, flags what looks off in code, has Claude review each session in a Managed Agents dynamic workflow, and returns a ranked report with quoted evidence.",
+    "categories": [
+      "Claude Managed Agents",
+      "Cybersecurity",
+      "Agent Patterns"
+    ],
+    "authors": [
+      "Brad Abrams"
+    ],
+    "date": "2026-10-16",
+    "registered": true,
+    "cells": 58,
+    "code": 26,
+    "sha256": "e270b2b39571fc562186645a3295164124386e225adc9e322844c65d69a75380"
+  },
+  {
+    "path": "managed_agents/CMA_cap_session_spend.ipynb",
+    "title": "Budgets: cap what a session can spend",
+    "description": "Set an enforced list-cost budget on a Managed Agents session, watch spend accumulate through session.usage events, catch the budget_reached pause, and raise, lower, or remove the cap with sessions.update.",
+    "categories": [
+      "Claude Managed Agents",
+      "Observability"
+    ],
+    "authors": [
+      "CJ Avilla"
+    ],
+    "date": "2026-07-23",
+    "registered": true,
+    "cells": 24,
+    "code": 12,
+    "sha256": "418bad2432fded6a53b851f572be8cc8f32b7195cdc51569ba6bd150b2f90fa1"
+  },
+  {
+    "path": "managed_agents/CMA_consult_an_advisor.ipynb",
+    "title": "Advisor: let a working agent consult a stronger model mid-turn",
+    "description": "Add an advisor entry to a Managed Agents roster so a mid-tier working model can consult a more capable model inside a turn, read each consultation off the event stream, price it from the advisor thread's usage, and handle the redacted delivery arm.",
+    "categories": [
+      "Claude Managed Agents",
+      "Agent Patterns"
+    ],
+    "authors": [
+      "CJ Avilla"
+    ],
+    "date": "2026-07-23",
+    "registered": true,
+    "cells": 18,
+    "code": 8,
+    "sha256": "dbf4cf46b0413c25d15670d2866ffd79b45f259df3dbded14f284d7c30417fd1"
+  },
+  {
+    "path": "managed_agents/CMA_coordinate_specialist_team.ipynb",
+    "title": "Multiagent: coordinate a specialist team",
+    "description": "Heterogeneous team via the multiagent coordinator config — a coordinator runs three specialists (web-search researcher, file-reading librarian, rules-based pricer) with scoped toolsets to assemble a sales proposal, plus an advisor entry the coordinator consults before writing. Covers the multiagent field, the thread_created / thread_message_received event types, and per-role tool scoping.",
+    "categories": [
+      "Claude Managed Agents",
+      "Tools"
+    ],
+    "authors": [
+      "Mark Nowicki"
+    ],
+    "date": "2026-05-03",
+    "registered": true,
+    "cells": 19,
+    "code": 9,
+    "sha256": "17d34b7d2087e8e61b588c956e6e10eb502634f1f52a62611cb67c57b8c64314"
+  },
+  {
+    "path": "managed_agents/CMA_dreaming_with_a_dynamic_workflow.ipynb",
+    "title": "Dreaming with a dynamic workflow",
+    "description": "Build a small working dream for your agents. A Managed Agents dynamic workflow reads finished sessions, distills them into a wiki-style memory store that future sessions mount read-only, and can run every night from cron.",
+    "categories": [
+      "Claude Managed Agents",
+      "Agent Patterns"
+    ],
+    "authors": [
+      "Brad Abrams"
+    ],
+    "date": "2026-11-02",
+    "registered": true,
+    "cells": 35,
+    "code": 13,
+    "sha256": "b42a1c83305d65aacc946c9f765a272072d2571de96a5b55c2c16766a31cdaf0"
+  },
+  {
+    "path": "managed_agents/CMA_explore_unfamiliar_codebase.ipynb",
+    "title": "Explore: grounding in an unfamiliar codebase",
+    "description": "This notebook drops the agent into a repository it's never seen before and asks it to figure out the real architecture.",
+    "categories": [
+      "Claude Managed Agents"
+    ],
+    "authors": [],
+    "date": null,
+    "registered": false,
+    "cells": 14,
+    "code": 7,
+    "sha256": "10f888133fef99ae056c601d0ad2372328f447ab6c2e6876a9df2b6a63622de0"
+  },
+  {
+    "path": "managed_agents/CMA_gate_human_in_the_loop.ipynb",
+    "title": "Gate: human-in-the-loop with custom tools",
+    "description": "Many workflows sit in the gap between \"fully automate\" and \"always ask a human.\" Expense approval is a classic example: the agent can handle the clear cases on its own, but it should know when to escalate ambiguous ones for human review.",
+    "categories": [
+      "Claude Managed Agents"
+    ],
+    "authors": [],
+    "date": null,
+    "registered": false,
+    "cells": 9,
+    "code": 4,
+    "sha256": "2393725c302b2cd46733e9ce418f8730a6ac084478a814b9400398cba0df6a4d"
+  },
+  {
+    "path": "managed_agents/CMA_iterate_fix_failing_tests.ipynb",
+    "title": "Managed Agents tutorial: iterate on a failing test suite",
+    "description": "Entry-point tutorial for the Claude Managed Agents API. Walks through agent / environment / session creation, file mounts, and the streaming event loop by getting an agent to fix three planted bugs in a calc.py package.",
+    "categories": [
+      "Claude Managed Agents",
+      "Tools"
+    ],
+    "authors": [
+      "Paul Yang"
+    ],
+    "date": "2026-04-08",
+    "registered": true,
+    "cells": 20,
+    "code": 9,
+    "sha256": "550def2276acfd13532af520ab3231f9d39cef7d37fe51f506779a41b94625e3"
+  },
+  {
+    "path": "managed_agents/CMA_operate_in_production.ipynb",
+    "title": "Managed Agents tutorial: production setup",
+    "description": "End-to-end production story for Managed Agents — vault-backed MCP credentials, the session.status_idled webhook pattern for human-in-the-loop without long-lived connections, the session.budget_reached webhook, inference_geo pinning for residency, and the resource lifecycle CRUD verbs.",
+    "categories": [
+      "Claude Managed Agents",
+      "Integrations"
+    ],
+    "authors": [
+      "Paul Yang"
+    ],
+    "date": "2026-04-08",
+    "registered": true,
+    "cells": 18,
+    "code": 7,
+    "sha256": "7a04d1a122124a62571a4490ee56c9d71c046bab2ddae7a6f3888042dcdd0d45"
+  },
+  {
+    "path": "managed_agents/CMA_orchestrate_issue_to_pr.ipynb",
+    "title": "Orchestrate: from issue to merged PR",
+    "description": "This notebook walks the agent through a realistic end-to-end loop: read a vague bug report, find the bug, fix it, open a PR, survive CI, address review feedback, and merge.",
+    "categories": [
+      "Claude Managed Agents"
+    ],
+    "authors": [],
+    "date": null,
+    "registered": false,
+    "cells": 11,
+    "code": 5,
+    "sha256": "d5fce8de7cd8ee27d6992ab7d7150bf2ee97a100c7b13a08918c2b8690012fd8"
+  },
+  {
+    "path": "managed_agents/CMA_pin_inference_geo.ipynb",
+    "title": "Data residency: pin an agent's inference geography",
+    "description": "Pin a Managed Agents agent to US-region inference with model.inference_geo, confirm the pin on a session, work with the workspace allowed_inference_geos policy, and override the geography for a single session with agent_with_overrides.",
+    "categories": [
+      "Claude Managed Agents",
+      "Tools"
+    ],
+    "authors": [
+      "CJ Avilla"
+    ],
+    "date": "2026-07-23",
+    "registered": true,
+    "cells": 15,
+    "code": 7,
+    "sha256": "6540a802c39d3249acd88092e1eebf6940e77c6783b7f6949fc18c2dafac8494"
+  },
+  {
+    "path": "managed_agents/CMA_plan_big_execute_small.ipynb",
+    "title": "Orchestrator pattern: big models for planning, small models for execution",
+    "description": "Two-model team economics via the multiagent config — a frontier orchestrator plans and synthesizes while cheap search workers do the token-heavy web reading in parallel threads, compared against a rigor-matched solo-frontier control with real bills. Covers per-thread usage.list_cost metering, cost attribution, and a session budget as the fan-out guardrail.",
+    "categories": [
+      "Claude Managed Agents"
+    ],
+    "authors": [
+      "Brad Abrams"
+    ],
+    "date": "2026-07-02",
+    "registered": true,
+    "cells": 15,
+    "code": 6,
+    "sha256": "6e7096d557a0958c39a7ea56689f77c5abaf6763ec62d949115e33187d4a6848"
+  },
+  {
+    "path": "managed_agents/CMA_prompt_versioning_and_rollback.ipynb",
+    "title": "Managed Agents tutorial: prompt versioning and rollback",
+    "description": "Server-side prompt versioning — create v1, evaluate against a labelled test set, ship v2, detect a regression, roll back by pinning sessions to version 1. Covers agents.update, version pinning on sessions.create, and where the review gate moves when prompts are not code.",
+    "categories": [
+      "Claude Managed Agents",
+      "Evals"
+    ],
+    "authors": [
+      "Mark Nowicki"
+    ],
+    "date": "2026-04-07",
+    "registered": true,
+    "cells": 23,
+    "code": 9,
+    "sha256": "94972fed0bb47b185600a6c1fcd958db146e4bf2a416857ef03753a502a487f0"
+  },
+  {
+    "path": "managed_agents/CMA_remember_user_preferences.ipynb",
+    "title": "Build agents that remember your users",
+    "description": "Give your Claude Managed Agents a Memory store so they learn and remember your users' preferences across multiple interactions.",
+    "categories": [
+      "Claude Managed Agents",
+      "Tools"
+    ],
+    "authors": [
+      "Gagan Bhat"
+    ],
+    "date": "2026-04-24",
+    "registered": true,
+    "cells": 26,
+    "code": 11,
+    "sha256": "2dc019a6814f04a77a846669d180f18d4eea976079e7e2cdcc63081e7804d780"
+  },
+  {
+    "path": "managed_agents/CMA_review_pull_requests.ipynb",
+    "title": "Unblocking Code Review with Claude Managed Agents",
+    "description": "Find, prove and fix a pull request's bugs on Claude Managed Agents, with a custom tool your code answers deciding each proof.",
+    "categories": [
+      "Claude Managed Agents",
+      "Agent Patterns"
+    ],
+    "authors": [
+      "Omeed Mariani"
+    ],
+    "date": "2026-12-07",
+    "registered": true,
+    "cells": 37,
+    "code": 18,
+    "sha256": "a36c021826278b2de3fcf0642189a8da276821dac49263bb2ca2f495c8a81f43"
+  },
+  {
+    "path": "managed_agents/CMA_use_skills_from_a_repo.ipynb",
+    "title": "Skills: pick up a repo's .claude/skills automatically",
+    "description": "Mount a GitHub repository so its root .claude/skills directory is discovered at session start and injected into the agent, watch the read-then-follow protocol when a request matches a skill description, and learn the layout and lifecycle rules.",
+    "categories": [
+      "Claude Managed Agents",
+      "Skills"
+    ],
+    "authors": [
+      "CJ Avilla"
+    ],
+    "date": "2026-07-23",
+    "registered": true,
+    "cells": 19,
+    "code": 8,
+    "sha256": "1abf97572d83bef7cd9dc3e6f167918ed8aaba5d9bab5d9958669195938d0fee"
+  },
+  {
+    "path": "managed_agents/CMA_verify_with_outcome_grader.ipynb",
+    "title": "Outcomes: agents that verify their own work",
+    "description": "Build a grade-and-revise loop with Outcomes: a writer drafts a cited research brief, a stateless grader fetches every URL and checks every quote against a rubric, and feedback drives revisions until the brief passes. Covers user.define_outcome, the span.outcome_evaluation_* events, and how to write a rubric the grader can act on.",
+    "categories": [
+      "Claude Managed Agents",
+      "Evals"
+    ],
+    "authors": [
+      "Mark Nowicki",
+      "Gagan Bhat"
+    ],
+    "date": "2026-05-03",
+    "registered": true,
+    "cells": 17,
+    "code": 7,
+    "sha256": "831a8efc33dc88f595768e01967ca9e925cf985d982880d2b565057dfa745297"
+  },
+  {
+    "path": "managed_agents/CMA_watch_subagents_live.ipynb",
+    "title": "Multiagent: watch a curriculum team work in real time",
+    "description": "Stream a coordinator and its subagents live with per-thread event deltas, seed the session with initial_events, set model effort per agent, and update agents without the version round trip.",
+    "categories": [
+      "Claude Managed Agents",
+      "Observability"
+    ],
+    "authors": [
+      "CJ Avilla"
+    ],
+    "date": "2026-07-15",
+    "registered": true,
+    "cells": 28,
+    "code": 13,
+    "sha256": "9e7abd41cff65177bd74bf17d8e65d64521dc4fca31ecce28f0751ada3b91071"
+  },
+  {
+    "path": "managed_agents/CMA_with_mongodb_atlas.ipynb",
+    "title": "Fraud Review Agent with MongoDB Atlas and Claude Managed Agents",
+    "description": "Bring MongoDB Atlas to a Claude Managed Agent as its retrieval engine, graph store, and system of record — three credential-safe ways to connect, the four retrieval patterns (vector, full-text, reciprocal rank fusion, $graphLookup) as liftable building blocks, and a human-in-the-loop fraud-review agent that records decisions and an append-only audit trail in the same cluster.",
+    "categories": [
+      "Claude Managed Agents",
+      "RAG & Retrieval",
+      "Integrations",
+      "Tools"
+    ],
+    "authors": [
+      "Mohammad Daoud Farooqi"
+    ],
+    "date": "2026-06-22",
+    "registered": true,
+    "cells": 39,
+    "code": 19,
+    "sha256": "b535b8e30efef0d5b147b09594b1e3f08ac1e619aa2dd5b47880c2882e3e7c89"
+  },
+  {
+    "path": "managed_agents/data_analyst_agent.ipynb",
+    "title": "Build a data analyst agent with Claude Managed Agents",
+    "description": "Build an analyst that turns a CSV into a narrative HTML report with interactive charts, using a sandboxed environment and file mounting.",
+    "categories": [
+      "Claude Managed Agents",
+      "Tools"
+    ],
+    "authors": [
+      "Charmaine Lee",
+      "Jess Yan"
+    ],
+    "date": "2026-04-08",
+    "registered": true,
+    "cells": 18,
+    "code": 9,
+    "sha256": "58d9d058dafaf066c11d755ff4e6e5c56b25403c56044f3d35d60ff2278eba25"
+  },
+  {
+    "path": "managed_agents/slack_data_bot.ipynb",
+    "title": "Build a Slack data analyst bot with Claude Managed Agents",
+    "description": "Mention the bot with a CSV to get an analysis report in-thread, with multi-turn follow-ups on the same session.",
+    "categories": [
+      "Claude Managed Agents",
+      "Integrations"
+    ],
+    "authors": [
+      "Charmaine Lee"
+    ],
+    "date": "2026-04-08",
+    "registered": true,
+    "cells": 12,
+    "code": 6,
+    "sha256": "5685f8c9d17b32a978b8572ca110a418b9fa7df4c3c0d10e44f1d4af51ba440f"
+  },
+  {
+    "path": "managed_agents/sre_incident_responder.ipynb",
+    "title": "Build an SRE incident response agent with Claude Managed Agents",
+    "description": "Wire Claude into your on-call flow: when an alert fires, the agent reads logs and runbooks, pinpoints the root cause, opens a fix PR, and waits for your approval before merging.",
+    "categories": [
+      "Claude Managed Agents",
+      "Observability"
+    ],
+    "authors": [
+      "Gagan Bhat"
+    ],
+    "date": "2026-04-10",
+    "registered": true,
+    "cells": 21,
+    "code": 10,
+    "sha256": "b317da3818e07c98d0b0092604dda510fef38cbdfe5b1d4b31ddd853dd01f38a"
+  },
+  {
+    "path": "misc/admin_api.ipynb",
+    "title": "Manage your organization with the Admin API",
+    "description": "Invite users, create workspaces, audit API keys, provision service accounts, and read rate limits with client.beta.organization in the Python SDK.",
+    "categories": [
+      "Observability"
+    ],
+    "authors": [
+      "CJ Avilla"
+    ],
+    "date": "2026-08-26",
+    "registered": true,
+    "cells": 35,
+    "code": 16,
+    "sha256": "5dcf29ba952f8b0efdf716ed8cf19920f995b8b03a3cba794d8a5edd56b4b4e7"
+  },
+  {
+    "path": "misc/batch_processing.ipynb",
+    "title": "Batch processing with Message Batches API",
+    "description": "Process large volumes of Claude requests asynchronously with 50% cost reduction using batches.",
+    "categories": [
+      "Responses"
+    ],
+    "authors": [
+      "Alex Albert"
+    ],
+    "date": "2024-10-08",
+    "registered": true,
+    "cells": 14,
+    "code": 7,
+    "sha256": "b3caca67bd85198702913127da2d461c5f8188cc77398f269a61d93ed7188a08"
+  },
+  {
+    "path": "misc/building_evals.ipynb",
+    "title": "Building evals",
+    "description": "Build robust evaluation systems to measure and improve Claude's performance on key metrics.",
+    "categories": [
+      "Evals"
+    ],
+    "authors": [
+      "Alex Albert"
+    ],
+    "date": "2024-03-03",
+    "registered": true,
+    "cells": 18,
+    "code": 10,
+    "sha256": "55404602407a112a1eaacf0abc527d30a009fd89d7b3c410add0ec7a34c6794e"
+  },
+  {
+    "path": "misc/building_moderation_filter.ipynb",
+    "title": "Building a moderation filter with Claude",
+    "description": "Build customizable content moderation filters by defining rules and categories in prompts.",
+    "categories": [
+      "Responses"
+    ],
+    "authors": [
+      "Alex Albert"
+    ],
+    "date": "2024-03-03",
+    "registered": true,
+    "cells": 13,
+    "code": 6,
+    "sha256": "f7b19ebf9c6ae4aa58b403f859fae1cb5da1af6bd4fe17c6d4babc2f3d8588c5"
+  },
+  {
+    "path": "misc/generate_test_cases.ipynb",
+    "title": "Generate synthetic test data for your prompt template",
+    "description": "Generate synthetic test cases to evaluate and improve your Claude prompt templates effectively.",
+    "categories": [
+      "Evals"
+    ],
+    "authors": [
+      "Anthropic"
+    ],
+    "date": "2024-08-16",
+    "registered": true,
+    "cells": 29,
+    "code": 15,
+    "sha256": "12196dd8085dcdea7ce65eb251593c457ad23dbc4bfdff4b0119d1a502771f99"
+  },
+  {
+    "path": "misc/how_to_enable_json_mode.ipynb",
+    "title": "Prompting Claude for \"JSON mode\"",
+    "description": "Get reliable JSON output from Claude using effective prompting techniques without constrained sampling.",
+    "categories": [
+      "Responses"
+    ],
+    "authors": [
+      "Alex Albert"
+    ],
+    "date": "2024-03-03",
+    "registered": true,
+    "cells": 21,
+    "code": 11,
+    "sha256": "05c7a7be1fdcf5de7f85dd619240dae7971ef141e861305c4c20897cf3ab083b"
+  },
+  {
+    "path": "misc/how_to_make_sql_queries.ipynb",
+    "title": "How to make SQL queries with Claude",
+    "description": "Generate SQL queries from natural language questions using Claude with database schema context.",
+    "categories": [
+      "RAG & Retrieval"
+    ],
+    "authors": [
+      "Alex Albert"
+    ],
+    "date": "2024-03-03",
+    "registered": true,
+    "cells": 16,
+    "code": 8,
+    "sha256": "6531f095decfc8e81d2f821a6afd21ef7f1b44ae00175de7b3df8977a802fa10"
+  },
+  {
+    "path": "misc/metaprompt.ipynb",
+    "title": "Metaprompt",
+    "description": "Prompt engineering tool that generates starting prompts for your tasks to solve blank-page problem.",
+    "categories": [
+      "Responses"
+    ],
+    "authors": [
+      "Anthropic"
+    ],
+    "date": "2024-03-18",
+    "registered": true,
+    "cells": 22,
+    "code": 10,
+    "sha256": "acff3b4a04d21fa8bd5d95f3e34615e07c9ff0a3946d3d2219e142a4634b4c91"
+  },
+  {
+    "path": "misc/pdf_upload_summarization.ipynb",
+    "title": "\"Uploading\" PDFs to Claude via the API",
+    "description": "Process and summarize PDF documents using Claude API with text extraction and encoding.",
+    "categories": [
+      "RAG & Retrieval"
+    ],
+    "authors": [
+      "Anthropic"
+    ],
+    "date": "2023-08-15",
+    "registered": true,
+    "cells": 11,
+    "code": 6,
+    "sha256": "94da7e2a3b38448e71a0e6a28716bd9b08857868b654369432f629bad89450a5"
+  },
+  {
+    "path": "misc/prompt_caching.ipynb",
+    "title": "Prompt caching through the Claude API",
+    "description": "Cache and reuse prompt context for cost savings and faster responses with detailed instructions.",
+    "categories": [
+      "Responses"
+    ],
+    "authors": [
+      "Alex Albert"
+    ],
+    "date": "2024-08-14",
+    "registered": true,
+    "cells": 21,
+    "code": 9,
+    "sha256": "d431741414bd4f7b8aeed8b1bba73e371e819c5f75cdb5a35b7acd9a46becf8f"
+  },
+  {
+    "path": "misc/read_web_pages_with_haiku.ipynb",
+    "title": "Summarizing web page content with Claude Haiku",
+    "description": "Fetch and summarize web page content using Claude Haiku via URL extraction.",
+    "categories": [
+      "RAG & Retrieval"
+    ],
+    "authors": [
+      "Alex Albert"
+    ],
+    "date": "2024-03-13",
+    "registered": true,
+    "cells": 10,
+    "code": 5,
+    "sha256": "ae6f9fd4ac754737ef145ddf2cadf444d61a17f06b08c9e33da7a1bdfb874d54"
+  },
+  {
+    "path": "misc/sampling_past_max_tokens.ipynb",
+    "title": "Sampling responses from Claude beyond the max tokens limit",
+    "description": "Generate longer responses beyond max_tokens limit using prefill technique with message continuation.",
+    "categories": [
+      "Responses"
+    ],
+    "authors": [
+      "Anthropic"
+    ],
+    "date": "2024-05-08",
+    "registered": true,
+    "cells": 12,
+    "code": 5,
+    "sha256": "f2bd5bb73f3f257ade78f9a7d7ec0fbeb505d50b9997848487422d784396b965"
+  },
+  {
+    "path": "misc/session_memory_compaction.ipynb",
+    "title": "Session memory compaction",
+    "description": "Manage long-running Claude conversations with instant session memory compaction using background threading and prompt caching.",
+    "categories": [
+      "Agent Patterns",
+      "Responses"
+    ],
+    "authors": [
+      "Joe Shamon"
+    ],
+    "date": "2026-01-16",
+    "registered": true,
+    "cells": 29,
+    "code": 12,
+    "sha256": "078a521585ff67249e81ec93c6abce334aa8fa3754b207fb5af97694c666e864"
+  },
+  {
+    "path": "misc/speculative_prompt_caching.ipynb",
+    "title": "Speculative prompt caching",
+    "description": "Reduce time-to-first-token by warming cache speculatively while users formulate their queries.",
+    "categories": [
+      "Responses"
+    ],
+    "authors": [
+      "Anthropic"
+    ],
+    "date": "2025-05-15",
+    "registered": true,
+    "cells": 15,
+    "code": 8,
+    "sha256": "ebcde38ee893349c6888ea34ab005ba62d11aefc685b58ac4337154021cbbb13"
+  },
+  {
+    "path": "misc/using_citations.ipynb",
+    "title": "Citations",
+    "description": "Enable Claude to provide detailed source citations when answering document-based questions for verification.",
+    "categories": [
+      "Responses",
+      "RAG & Retrieval"
+    ],
+    "authors": [
+      "Anthropic"
+    ],
+    "date": "2024-03-14",
+    "registered": true,
+    "cells": 17,
+    "code": 8,
+    "sha256": "db2dfd23788536147c6d11ecf17421c379b18b1faee880fe14d39d24707abc77"
+  },
+  {
+    "path": "multimodal/best_practices_for_vision.ipynb",
+    "title": "Best practices for using vision with Claude",
+    "description": "Tips and techniques for optimal image processing performance with Claude's vision capabilities.",
+    "categories": [
+      "Multimodal"
+    ],
+    "authors": [
+      "Alex Albert"
+    ],
+    "date": "2024-05-08",
+    "registered": true,
+    "cells": 32,
+    "code": 19,
+    "sha256": "2ec01e074754480964bb1d5b4eaca8326b68fbd2f5c2fe706aa2571056e0c68e"
+  },
+  {
+    "path": "multimodal/crop_tool.ipynb",
+    "title": "Giving Claude a zoom tool for reading fine image detail",
+    "description": "Give Claude a zoom tool that crops a region and magnifies it for detailed analysis of charts, documents, and diagrams.",
+    "categories": [
+      "Multimodal",
+      "Tools"
+    ],
+    "authors": [
+      "Nadine Yasser",
+      "Brad Abrams"
+    ],
+    "date": "2025-11-22",
+    "registered": true,
+    "cells": 24,
+    "code": 9,
+    "sha256": "a2e7bddee7a37229fc531e4cf43c81257dcb5d312e6be0b7f01f8f2ebcfabfe1"
+  },
+  {
+    "path": "multimodal/getting_started_with_vision.ipynb",
+    "title": "Getting started - how to pass images into Claude",
+    "description": "Tutorial on passing images to the Claude API for vision-based text analysis.",
+    "categories": [
+      "Multimodal"
+    ],
+    "authors": [
+      "Alex Albert"
+    ],
+    "date": "2024-03-03",
+    "registered": true,
+    "cells": 7,
+    "code": 5,
+    "sha256": "8795c8612f23749e462c52b3b9d0fcb2a77339a6341e2e1d9973a9cc00bb524e"
+  },
+  {
+    "path": "multimodal/how_to_transcribe_text.ipynb",
+    "title": "How to transcribe documents with Claude",
+    "description": "Extract and structure unstructured text from images and PDFs using Claude's vision.",
+    "categories": [
+      "Multimodal"
+    ],
+    "authors": [
+      "Alex Albert"
+    ],
+    "date": "2024-03-03",
+    "registered": true,
+    "cells": 18,
+    "code": 12,
+    "sha256": "70fa223733336daa498268efa1dc4682cce568ff87684a006a5b38dd744068a1"
+  },
+  {
+    "path": "multimodal/reading_charts_graphs_powerpoints.ipynb",
+    "title": "Working with charts, graphs, and slide decks",
+    "description": "Extract insights from charts, graphs, and presentations using Claude's vision analysis capabilities.",
+    "categories": [
+      "Multimodal"
+    ],
+    "authors": [
+      "Alex Albert"
+    ],
+    "date": "2024-03-03",
+    "registered": true,
+    "cells": 22,
+    "code": 11,
+    "sha256": "ee4a6017d63171639a08baa103d332449de111197228f20b6fcdb3b001b3ef58"
+  },
+  {
+    "path": "multimodal/using_sub_agents.ipynb",
+    "title": "Using Haiku as a sub-agent",
+    "description": "Analyze financial reports using Haiku sub-agents for extraction and Opus for synthesis.",
+    "categories": [
+      "Agent Patterns"
+    ],
+    "authors": [
+      "Alex Albert"
+    ],
+    "date": "2024-03-13",
+    "registered": true,
+    "cells": 18,
+    "code": 8,
+    "sha256": "4f094906f01dd5aaf13b4b088a39951695839f682131d71c71a7d892a5ed3b55"
+  },
+  {
+    "path": "observability/opentelemetry_tracing.ipynb",
+    "title": "Trace Claude API requests and Managed Agents sessions with OpenTelemetry",
+    "description": "Read the OpenTelemetry spans the Python SDK emits for Messages API requests, streams, tool-runner loops, and Managed Agents sessions, attribute by attribute. Then export to an OTLP backend and add a Console destination so the API's server-side spans join the same trace.",
+    "categories": [
+      "Observability",
+      "Claude Managed Agents"
+    ],
+    "authors": [
+      "CJ Avilla"
+    ],
+    "date": "2026-10-13",
+    "registered": true,
+    "cells": 30,
+    "code": 11,
+    "sha256": "aa0b5df3adcb1b3db942a716b3567541a680853c29dba6e7ac146f03d22c72c9"
+  },
+  {
+    "path": "observability/usage_cost_api.ipynb",
+    "title": "Usage & cost Admin API cookbook",
+    "description": "Programmatically access and analyze your Claude API usage and cost data via Admin API.",
+    "categories": [
+      "Observability"
+    ],
+    "authors": [
+      "Anthropic"
+    ],
+    "date": "2025-08-18",
+    "registered": true,
+    "cells": 14,
+    "code": 6,
+    "sha256": "9181758f5bbffdff2a0397ec0fe091aa0844bac8c1ba29307ea079c2c0609b9c"
+  },
+  {
+    "path": "patterns/agents/async_multi_agent_orchestration.ipynb",
+    "title": "Async multi-agent orchestration",
+    "description": "Two async multi-agent patterns — a fixed N-agent team with peer messaging through a shared hub, and dynamically spawned async subagents — reduced to their bare messaging and lifecycle mechanics.",
+    "categories": [
+      "Agent Patterns"
+    ],
+    "authors": [
+      "Paul Chen"
+    ],
+    "date": "2026-06-08",
+    "registered": true,
+    "cells": 18,
+    "code": 10,
+    "sha256": "c2f15e5c7e2523b88c00479d666cd57c2634967876ad6e7bda20cdd2705af7e6"
+  },
+  {
+    "path": "patterns/agents/basic_workflows.ipynb",
+    "title": "Basic workflows",
+    "description": "Three simple multi-LLM workflow patterns trading cost or latency for improved performance.",
+    "categories": [
+      "Agent Patterns"
+    ],
+    "authors": [
+      "Anthropic"
+    ],
+    "date": "2024-12-19",
+    "registered": true,
+    "cells": 7,
+    "code": 5,
+    "sha256": "afa06eb29b3409f66069510dbdfbb8c97f52e8860e74eba93f95d6fb29faa56a"
+  },
+  {
+    "path": "patterns/agents/evaluator_optimizer.ipynb",
+    "title": "Evaluator optimizer",
+    "description": "Workflow pattern using one LLM for generation and another for evaluation feedback loop.",
+    "categories": [
+      "Agent Patterns",
+      "Evals"
+    ],
+    "authors": [
+      "Anthropic"
+    ],
+    "date": "2024-12-19",
+    "registered": true,
+    "cells": 4,
+    "code": 2,
+    "sha256": "3d50881c3d7974ae30c27535f4ea0b344740c7b4c3efbd2acfa9e6e4a875493c"
+  },
+  {
+    "path": "patterns/agents/latency_multi_agent.ipynb",
+    "title": "Multi-agent teams under latency pressure and budgets",
+    "description": "Starter code for a lead-and-helpers agent team with a shared wall-clock and two ways to make time matter, either a time-matters sentence or a latency budget on the clock line.",
+    "categories": [
+      "Agent Patterns",
+      "Tools"
+    ],
+    "authors": [
+      "Eric Loreaux"
+    ],
+    "date": "2026-09-18",
+    "registered": true,
+    "cells": 18,
+    "code": 9,
+    "sha256": "2a2565350aff96f994376bf8f0ddc0e791eaaf843ddcf4a13a7b08a781715917"
+  },
+  {
+    "path": "patterns/agents/orchestrator_workers.ipynb",
+    "title": "Orchestrator workers",
+    "description": "Central LLM dynamically delegates tasks to worker LLMs and synthesizes their combined results.",
+    "categories": [
+      "Agent Patterns"
+    ],
+    "authors": [
+      "Anthropic"
+    ],
+    "date": "2024-12-19",
+    "registered": true,
+    "cells": 6,
+    "code": 2,
+    "sha256": "7b84605af207aba1d34879e79ebf1a4792ff61dd7137d10e796505d19a5329c9"
+  },
+  {
+    "path": "skills/notebooks/01_skills_introduction.ipynb",
+    "title": "Introduction to Claude Skills",
+    "description": "Create documents, analyze data, automate workflows with Claude's Excel, PowerPoint, PDF skills.",
+    "categories": [
+      "Skills"
+    ],
+    "authors": [
+      "Alex Notov"
+    ],
+    "date": "2025-10-14",
+    "registered": true,
+    "cells": 40,
+    "code": 9,
+    "sha256": "bae1b9b63919412e17954dd8310e3d8a5667d5c676451291ba0f4c5c4ee8523f"
+  },
+  {
+    "path": "skills/notebooks/02_skills_financial_applications.ipynb",
+    "title": "Claude Skills for financial applications",
+    "description": "Build financial dashboards and portfolio analytics using Claude's Excel, PowerPoint, PDF skills.",
+    "categories": [
+      "Skills"
+    ],
+    "authors": [
+      "Alex Notov"
+    ],
+    "date": "2025-10-15",
+    "registered": true,
+    "cells": 24,
+    "code": 10,
+    "sha256": "f0308b7d8c40d5e91dec81bad2eb95107c1c2239e8acb7934d9c0f35d5a6f93d"
+  },
+  {
+    "path": "skills/notebooks/03_skills_custom_development.ipynb",
+    "title": "Building custom Skills for Claude",
+    "description": "Create, deploy, and manage custom skills extending Claude with specialized organizational workflows.",
+    "categories": [
+      "Skills"
+    ],
+    "authors": [
+      "Alex Notov"
+    ],
+    "date": "2025-10-15",
+    "registered": true,
+    "cells": 37,
+    "code": 14,
+    "sha256": "3ea9a698218da068a4a173e17672c8d3de605b36ef7389d6b8164a9afe910eb9"
+  },
+  {
+    "path": "third_party/Deepgram/prerecorded_audio.ipynb",
+    "title": "Transcribe an audio file with Deepgram & use Anthropic to prepare interview questions!",
+    "description": "Transcribe audio with Deepgram and generate interview questions using Claude for preparation.",
+    "categories": [
+      "Integrations",
+      "Multimodal"
+    ],
+    "authors": [
+      "john-vajda"
+    ],
+    "date": "2024-04-10",
+    "registered": true,
+    "cells": 14,
+    "code": 5,
+    "sha256": "a486e17b36c9f6173baa796d351979ab52f436d10686cdc13340fdb5430f757e"
+  },
+  {
+    "path": "third_party/ElevenLabs/low_latency_stt_claude_tts.ipynb",
+    "title": "Low latency voice assistant with ElevenLabs",
+    "description": "Build a low-latency voice assistant using ElevenLabs for speech-to-text and text-to-speech combined with Claude.",
+    "categories": [
+      "Integrations"
+    ],
+    "authors": [
+      "Adriaan Engelbrecht"
+    ],
+    "date": "2025-11-24",
+    "registered": true,
+    "cells": 26,
+    "code": 12,
+    "sha256": "1e2a4f5bf29dd9740619342f2ce4e097fd04cf92354a2df2e571551cd2a07209"
+  },
+  {
+    "path": "third_party/LlamaIndex/Basic_RAG_With_LlamaIndex.ipynb",
+    "title": "RAG pipeline with LlamaIndex",
+    "description": "Build basic RAG pipeline with LlamaIndex for document retrieval and question answering.",
+    "categories": [
+      "Integrations",
+      "RAG & Retrieval"
+    ],
+    "authors": [
+      "Ravi Theja"
+    ],
+    "date": "2024-03-01",
+    "registered": true,
+    "cells": 21,
+    "code": 12,
+    "sha256": "64dd4e4ba18fdbde10755e86fcebf65391685d2d2229b4cb6424ba2b74c39a09"
+  },
+  {
+    "path": "third_party/LlamaIndex/Multi_Document_Agents.ipynb",
+    "title": "Multi-document agents",
+    "description": "Build RAG for large document collections using DocumentAgents with ReAct Agent pattern.",
+    "categories": [
+      "Integrations",
+      "RAG & Retrieval",
+      "Agent Patterns"
+    ],
+    "authors": [
+      "Ravi Theja"
+    ],
+    "date": "2024-03-02",
+    "registered": true,
+    "cells": 30,
+    "code": 19,
+    "sha256": "0a3d47d846155bd58d4b26dd9ac4ed0cc25004ac19be54084947eed226599b00"
+  },
+  {
+    "path": "third_party/LlamaIndex/Multi_Modal.ipynb",
+    "title": "Multi-modal",
+    "description": "Use LlamaIndex's Anthropic MultiModal LLM abstraction for image understanding and reasoning.",
+    "categories": [
+      "Integrations",
+      "Multimodal"
+    ],
+    "authors": [
+      "Ravi Theja"
+    ],
+    "date": "2024-03-08",
+    "registered": true,
+    "cells": 25,
+    "code": 17,
+    "sha256": "d5fb7ba671219149e7194f6c26bb1733107a87b059e11ba2020f7e196bd2d575"
+  },
+  {
+    "path": "third_party/LlamaIndex/ReAct_Agent.ipynb",
+    "title": "ReAct agent",
+    "description": "Create ReAct agents with LlamaIndex for tool-based reasoning and action workflows.",
+    "categories": [
+      "Integrations",
+      "Agent Patterns",
+      "Tools"
+    ],
+    "authors": [
+      "Ravi Theja"
+    ],
+    "date": "2024-03-02",
+    "registered": true,
+    "cells": 38,
+    "code": 22,
+    "sha256": "20167dc04f4c73885afd0c8cac425cf173fb5f4db37637682d80c7ba43cbb18a"
+  },
+  {
+    "path": "third_party/LlamaIndex/Router_Query_Engine.ipynb",
+    "title": "RouterQuery engine",
+    "description": "Route queries to different indices using LlamaIndex RouterQueryEngine for multi-document search.",
+    "categories": [
+      "Integrations",
+      "RAG & Retrieval"
+    ],
+    "authors": [
+      "Ravi Theja"
+    ],
+    "date": "2024-03-01",
+    "registered": true,
+    "cells": 28,
+    "code": 17,
+    "sha256": "eb853c717049b77f5c451ade459c6555092f68126bfeb228cdde2bef46890173"
+  },
+  {
+    "path": "third_party/LlamaIndex/SubQuestion_Query_Engine.ipynb",
+    "title": "SubQuestionQueryEngine",
+    "description": "Decompose complex queries into sub-questions across multiple documents using LlamaIndex engine.",
+    "categories": [
+      "Integrations",
+      "RAG & Retrieval"
+    ],
+    "authors": [
+      "Ravi Theja"
+    ],
+    "date": "2024-03-01",
+    "registered": true,
+    "cells": 33,
+    "code": 20,
+    "sha256": "4e938e0e2e1b64095fcc770950b24d7ae84670c94f2a8158221e27c716b29685"
+  },
+  {
+    "path": "third_party/MongoDB/rag_using_mongodb.ipynb",
+    "title": "How to build a RAG system using Claude and MongoDB",
+    "description": "Build chatbot RAG system with Claude and MongoDB using tech news as knowledge base.",
+    "categories": [
+      "Integrations",
+      "RAG & Retrieval"
+    ],
+    "authors": [
+      "Richmond Alake"
+    ],
+    "date": "2024-03-06",
+    "registered": true,
+    "cells": 27,
+    "code": 14,
+    "sha256": "82b0773cf303e19b5c68f8d7f46c50127e10d0e6cdba87ff4fa249e0b3a9e678"
+  },
+  {
+    "path": "third_party/Pinecone/claude_3_rag_agent.ipynb",
+    "title": "Claude RAG agents with LangChain v1",
+    "description": "Build RAG agents with Claude using LangChain v1's updated agent framework patterns.",
+    "categories": [
+      "Integrations",
+      "RAG & Retrieval",
+      "Agent Patterns"
+    ],
+    "authors": [
+      "james-briggs"
+    ],
+    "date": "2024-03-14",
+    "registered": true,
+    "cells": 58,
+    "code": 27,
+    "sha256": "a411cf4478225e735c49e317ad07fd710b6704ca9718024224e18ad100219b29"
+  },
+  {
+    "path": "third_party/Pinecone/rag_using_pinecone.ipynb",
+    "title": "Retrieval-augmented generation using Pinecone",
+    "description": "Connect Claude with Pinecone vector database for retrieval-augmented generation and semantic search.",
+    "categories": [
+      "Integrations",
+      "RAG & Retrieval"
+    ],
+    "authors": [
+      "Alex Albert"
+    ],
+    "date": "2024-02-18",
+    "registered": true,
+    "cells": 31,
+    "code": 16,
+    "sha256": "46fd3f486691f2b71fe673a5b45db8378651d8b341c3a7582f9f7216add00cd8"
+  },
+  {
+    "path": "third_party/WolframAlpha/using_llm_api.ipynb",
+    "title": "Using the Wolfram Alpha LLM API as a tool with Claude",
+    "description": "Integrate Wolfram Alpha LLM API as Claude tool for computational queries and answers.",
+    "categories": [
+      "Integrations",
+      "Tools"
+    ],
+    "authors": [
+      "Alex Albert"
+    ],
+    "date": "2024-04-03",
+    "registered": true,
+    "cells": 10,
+    "code": 4,
+    "sha256": "1dad491b2ea160d599aa19f7b535d9f1fa54775b0ed7dde98cce9b3e10316d3f"
+  },
+  {
+    "path": "tool_evaluation/tool_evaluation.ipynb",
+    "title": "Tool evaluation",
+    "description": "Run parallel agent evaluations on tools independently from evaluation task files.",
+    "categories": [
+      "Evals"
+    ],
+    "authors": [
+      "Anthropic"
+    ],
+    "date": "2025-09-10",
+    "registered": true,
+    "cells": 15,
+    "code": 8,
+    "sha256": "3dbfa3f52c034f50e7711ca26a073b21d5898b6ba80003987699f7b877863ba6"
+  },
+  {
+    "path": "tool_use/automatic-context-compaction.ipynb",
+    "title": "Automatic context compaction",
+    "description": "Manage context limits in long-running agentic workflows by automatically compressing conversation history.",
+    "categories": [
+      "Tools",
+      "Agent Patterns"
+    ],
+    "authors": [
+      "Pedram Navid"
+    ],
+    "date": "2025-11-24",
+    "registered": true,
+    "cells": 27,
+    "code": 9,
+    "sha256": "51675584e68f3e1190752489cf5e480193481d3cd35c14c136d869104964e90f"
+  },
+  {
+    "path": "tool_use/calculator_tool.ipynb",
+    "title": "Using a calculator tool with Claude",
+    "description": "Provide Claude with calculator tool for arithmetic operations and mathematical problem solving.",
+    "categories": [
+      "Tools"
+    ],
+    "authors": [
+      "Alex Albert"
+    ],
+    "date": "2024-04-03",
+    "registered": true,
+    "cells": 11,
+    "code": 5,
+    "sha256": "b608f5ecc223cd4a10e436070efbda4ce42763f774d74ac06404835f345e041c"
+  },
+  {
+    "path": "tool_use/context_engineering/context_engineering_tools.ipynb",
+    "title": "Context engineering: memory, compaction, and tool clearing",
+    "description": "Compare context engineering strategies for long-running agents and learn when each applies, what it costs, and how they compose.",
+    "categories": [
+      "Tools",
+      "Agent Patterns"
+    ],
+    "authors": [
+      "Isabella He"
+    ],
+    "date": "2026-03-20",
+    "registered": true,
+    "cells": 53,
+    "code": 27,
+    "sha256": "3a6e9d388dce54b593b210d6ac70156b3301a00689b880ab9136f80756d5176f"
+  },
+  {
+    "path": "tool_use/customer_service_agent.ipynb",
+    "title": "Creating a customer service agent with client-side tools",
+    "description": "Build customer service chatbot with Claude using tools for customer lookup and order management.",
+    "categories": [
+      "Tools",
+      "Agent Patterns"
+    ],
+    "authors": [
+      "Alex Albert"
+    ],
+    "date": "2024-04-03",
+    "registered": true,
+    "cells": 15,
+    "code": 7,
+    "sha256": "22a92757b6c8e7bb956f295def7c4720fbe14d93bd2ef79606e11dadd0447941"
+  },
+  {
+    "path": "tool_use/extracting_structured_json.ipynb",
+    "title": "Extracting structured JSON using Claude and tool use",
+    "description": "Extract structured JSON data from various inputs using Claude's tool use capabilities.",
+    "categories": [
+      "Responses",
+      "Tools"
+    ],
+    "authors": [
+      "Alex Albert"
+    ],
+    "date": "2024-04-03",
+    "registered": true,
+    "cells": 15,
+    "code": 7,
+    "sha256": "2fca856390f4c6117a3135093048152d81c7e3a5a86614dee5eac1dc4589c872"
+  },
+  {
+    "path": "tool_use/memory_cookbook.ipynb",
+    "title": "Memory & context management with Claude",
+    "description": "Build AI agents with persistent memory using Claude's memory tool and context editing.",
+    "categories": [
+      "Tools",
+      "Agent Patterns"
+    ],
+    "authors": [
+      "Alex Notov"
+    ],
+    "date": "2025-05-22",
+    "registered": true,
+    "cells": 33,
+    "code": 6,
+    "sha256": "09d72b5b42ceaa090b1d2fd1a571d32a9301f662e968fc3f208030c56fb5463f"
+  },
+  {
+    "path": "tool_use/parallel_tools.ipynb",
+    "title": "Encouraging parallel tool calls with a batch tool",
+    "description": "Use a batch tool meta-pattern to encourage Claude to make parallel tool calls in a single turn.",
+    "categories": [
+      "Tools"
+    ],
+    "authors": [
+      "Anthropic"
+    ],
+    "date": "2025-03-05",
+    "registered": true,
+    "cells": 16,
+    "code": 7,
+    "sha256": "ee571c127ed55e01d93be531f71791c37d50f455b7a5ffaf660e146efd039db5"
+  },
+  {
+    "path": "tool_use/programmatic_tool_calling_ptc.ipynb",
+    "title": "Programmatic tool calling (PTC)",
+    "description": "Reduce latency and token consumption by letting Claude write code that calls tools programmatically in the code execution environment.",
+    "categories": [
+      "Tools"
+    ],
+    "authors": [
+      "Pedram Navid"
+    ],
+    "date": "2025-11-24",
+    "registered": true,
+    "cells": 24,
+    "code": 11,
+    "sha256": "3baca62936038231815ce0fd5d47ff011001e708df3e1ab8fb6c2ad86932396a"
+  },
+  {
+    "path": "tool_use/threat_intel_enrichment_agent.ipynb",
+    "title": "Threat intelligence enrichment agent",
+    "description": "Build an agent that autonomously investigates IOCs by querying multiple threat intel sources, cross-referencing findings, mapping to MITRE ATT&CK, and producing structured reports for SIEM and SOAR integration.",
+    "categories": [
+      "Tools",
+      "Agent Patterns",
+      "Cybersecurity"
+    ],
+    "authors": [
+      "Jannet Park"
+    ],
+    "date": "2026-04-07",
+    "registered": true,
+    "cells": 15,
+    "code": 7,
+    "sha256": "9d47a8948c515c3d243a362a347adf22c2972a529d5c9fdef8d6106012eed737"
+  },
+  {
+    "path": "tool_use/tool_choice.ipynb",
+    "title": "Tool choice",
+    "description": "Control how Claude selects tools using tool_choice parameter for forced or auto selection.",
+    "categories": [
+      "Tools"
+    ],
+    "authors": [
+      "Alex Albert"
+    ],
+    "date": "2024-05-15",
+    "registered": true,
+    "cells": 43,
+    "code": 20,
+    "sha256": "b7b66f81a0054d67915b49e883021215547ec347c649bb6077ff9a21c6a2fef2"
+  },
+  {
+    "path": "tool_use/tool_search_alternate_approaches.ipynb",
+    "title": "Tool Search: Alternate Approaches",
+    "description": "The goal of this cookbook is to show of some alternate approaches to using tool search (or really \"tool discovery\") with Claude.",
+    "categories": [
+      "Tools"
+    ],
+    "authors": [],
+    "date": null,
+    "registered": false,
+    "cells": 17,
+    "code": 8,
+    "sha256": "165dfb482718b6863712ccef61974c29948ac0a266e9a61157b4e873294c4bd5"
+  },
+  {
+    "path": "tool_use/tool_search_with_embeddings.ipynb",
+    "title": "Tool search with embeddings",
+    "description": "Scale Claude applications to thousands of tools using semantic embeddings for dynamic tool discovery.",
+    "categories": [
+      "Tools",
+      "RAG & Retrieval"
+    ],
+    "authors": [
+      "Henry Keetay"
+    ],
+    "date": "2025-11-24",
+    "registered": true,
+    "cells": 25,
+    "code": 12,
+    "sha256": "3723b7103d9c0bf567d07a105dc00f86ee1a16cd0684c7b32dfd96323a6c4c41"
+  },
+  {
+    "path": "tool_use/tool_use_with_pydantic.ipynb",
+    "title": "Note-saving tool with Pydantic and Anthropic tool use",
+    "description": "Create validated tools using Pydantic models for type-safe Claude tool use interactions.",
+    "categories": [
+      "Tools"
+    ],
+    "authors": [
+      "Alex Albert"
+    ],
+    "date": "2024-04-12",
+    "registered": true,
+    "cells": 17,
+    "code": 8,
+    "sha256": "35e0ea9b6be492f1ae38ad6575cf9bdcc87d6ef4b7f8f08f1cdb789cbb73f668"
+  },
+  {
+    "path": "tool_use/vision_with_tools.ipynb",
+    "title": "Using vision with tools",
+    "description": "Combine Claude's vision with tools to extract structured data from images like nutrition labels.",
+    "categories": [
+      "Multimodal",
+      "Tools"
+    ],
+    "authors": [
+      "Alex Albert"
+    ],
+    "date": "2024-05-15",
+    "registered": true,
+    "cells": 10,
+    "code": 5,
+    "sha256": "f3c95c1709dd1b8e7d68efe64e0ad0bdfb30771ee2476e116cee844df3420e84"
+  }
+]

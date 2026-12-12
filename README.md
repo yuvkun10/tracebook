@@ -1,14 +1,26 @@
 # Tracebook
 
-A hands-on retrieval cookbook built around an Australian payments handbook. Compare ranking methods, inspect the evidence and repeat the experiment with your own notes.
+[Browse Claude Cookbooks](https://yuvkun.me/tracebook/index.html) · [Open the retrieval lab](https://yuvkun.me/tracebook/lab.html) · [Watch the demo](https://yuvkun.me/media/tracebook.mp4)
 
-[Open the lab](https://yuvkun.me/tracebook/index.html) · [Watch the experiment](https://yuvkun.me/media/tracebook.mp4)
+![Tracebook notebook library](preview.jpg)
 
-![Tracebook retrieval experiment](preview.jpg)
+Read and search 105 original notebooks from [Anthropic’s Claude Cookbooks](https://github.com/anthropics/claude-cookbooks/tree/5484c267fba9131143ec5490643ad424faba18b4). Filter by topic, save recipes in this browser, copy code or download a notebook. The reader shows saved outputs. It never executes notebook code. Running downloads separately may require additional files and paid services.
+
+## Run locally
+
+Serve the repository with `python3 -m http.server 8080 --bind 127.0.0.1`. Open [the library](http://127.0.0.1:8080/) or [the lab](http://127.0.0.1:8080/lab.html). Run `node --test` for library integrity and retrieval tests.
+
+## Update the catalogue
+
+The [MIT-licensed snapshot](library/LICENSE) includes 101 registered examples and four additional notebooks. It is a reviewed subset of the repository. To regenerate metadata, check out the matching Anthropic revision alongside this project, then run `bun build-library.mjs ../claude-cookbooks`. The builder reads the upstream registry and authors and indexes only files already in `library/`. For a revision change, review the notebook files and images before updating the snapshot and tests. The reader uses local copies of Marked and DOMPurify with licences in `vendor/`.
+
+## Retrieval lab
+
+Compare ranking methods on an Australian payments handbook, inspect the evidence and repeat the experiment with your own notes.
 
 ## Recipe 1 • Establish a baseline
 
-Run `python3 -m http.server 8080 --bind 127.0.0.1` and visit [localhost](http://127.0.0.1:8080). Select **Keyword** and ask “When will I get my money back?” Compare the top passage with the refund document. BM25 rewards rare matching terms. A lexical match can still point to the wrong document.
+Select **Keyword** and ask “When will I get my money back?” Compare the top passage with the refund document. BM25 rewards rare matching terms. A lexical match can still point to the wrong document.
 
 ## Recipe 2 • Change the index
 

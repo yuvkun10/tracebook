@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en-AU">
+  <meta charset="utf-8" /><meta name="viewport" content="width=device-width,initial-scale=1" /><title>
+    Tracebook • A retrieval cookbook</title
+  ><link rel="stylesheet" href="./style.css" />
+  <header>
+    <b
+      ><svg
+        width="34"
+        height="31"
+        viewBox="0 0 36 32"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="2"
+      >
+        <path d="m2 10 15-8 17 8-17 8zM2 16l15 8 17-8M2 22l15 8 17-8" /></svg
+      >Tracebook</b
+    ><span>Retrieval lab</span><a href="./index.html">← Cookbooks</a>
+  </header>
+  <main>
+    <aside>
+      <small>Experiment</small>
+      <nav>
+        <button>01　Retrieve</button><button>02　Evaluate</button><button>03　Collection</button>
+      </nav>
+      <details class="tuning" open>
+      <summary>Index settings</summary>
+      <div class="params">
+        <label
+          >Passage length <output id="length"></output
+          ><input type="range" min="16" max="96" value="32" step="8" id="size" /></label
+        ><label
+          >Overlap <output id="overlap"></output
+          ><input type="range" min="0" max="12" value="8" step="2" id="ov" /></label
+        ><label
+          >Top results <output id="top"></output
+          ><input type="range" min="1" max="6" value="3" id="k" /></label
+        ><button id="reset">Reset settings ↺</button>
+      </div></details>
+    <a class="notebook" href="./index.html?book=capabilities/retrieval_augmented_generation/guide.ipynb">Open the notebook ↗</a>
+    </aside>
+    <article></article>
+  </main>
+  <script type="module" src="./lab.mjs"></script>
+</html>
