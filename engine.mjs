@@ -112,9 +112,9 @@ export function rank(docs, query, mode = 2, size = 32, overlap = 8) {
   }
   return ranked
 }
-export function evaluate(docs, size, overlap, k) {
+export function evaluate(docs, size, overlap, k, cases = questions) {
   return [0, 1, 2].map((mode) => {
-    const trials = questions.map(([query, id]) => {
+    const trials = cases.map(([query, id]) => {
       const hits = [...new Set(rank(docs, query, mode, size, overlap).map((h) => h.id))].slice(0, k)
       return { query, id, position: hits.indexOf(id) + 1, hits }
     })
@@ -127,19 +127,16 @@ export function evaluate(docs, size, overlap, k) {
 }
 export function extract(results, query) {
   const terms = new Set(tokens(query))
-  const used = new Set()
-  return results
-    .flatMap((r, i) => {
-      if (used.has(r.id)) return []
-      used.add(r.id)
-      const sentences = r.text.match(/[^.!?]+[.!?]?/g) || []
-      const score = (s) => tokens(s).filter((t) => terms.has(t)).length
-      const source = sentences.filter(
-        (s) =>
-          r.body.includes(s.trim().split(' ').slice(0, 3).join(' ')) || s.includes(r.body.slice(0, 20)),
-      )
-      const best = source.sort((a, b) => score(b) - score(a))[0]
-      return [{ quote: best?.trim() || r.body, index: i + 1 }]
+  const segments = new Intl.Segmenter('en-AU', { granularity: 'sentence' })
+  for (const [i, r] of results.entries()) {
+    // A title or summary match can retrieve a passage with no matching words.
+    // Never complete a partial sentence using text outside that passage.
+    const candidates = [...segments.segment(r.body)].map(({ segment }) => {
+      const matches = new Set(tokens(segment).filter((t) => terms.has(t)))
+      return { quote: segment.trim(), score: matches.size }
     })
-    .slice(0, 1)
+    const best = candidates.sort((a, b) => b.score - a.score)[0]
+    if (best?.score) return [{ quote: best.quote, index: i + 1 }]
+  }
+  return results.length ? [{ quote: results[0].body, index: 1 }] : []
 }

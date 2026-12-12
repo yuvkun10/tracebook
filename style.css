@@ -5,7 +5,7 @@ body {
   margin: 0;
   background: #faf9f4;
   color: #242824;
-  --ink: #155143;
+  --ink: #a4492e;
   --line: #deded3;
   font:
     15px/1.5 -apple-system,
@@ -398,4 +398,116 @@ html {
   aside {
     position: static;
   }
+}
+
+.benchmark {
+  display: grid;
+  grid-template-columns: 1.4fr 1fr auto;
+  align-items: end;
+  gap: 14px;
+  padding: 16px;
+}
+.benchmark label {
+  font-size: 13px;
+  min-width: 0;
+  color: var(--ink);
+  font-weight: 600;
+}
+.benchmark :is(input, select) {
+  width: 100%;
+  font-family: inherit;
+  font-size: 16px;
+  font-weight: 400;
+  height: 44px;
+  border: 0;
+  border-bottom: 1px solid var(--line);
+  background: white;
+  border-radius: 0;
+  color: #17241f;
+}
+.benchmark :is(input, select):focus {
+  outline: 2px solid var(--ink);
+  outline-offset: 1px;
+}
+.trial span,
+.answer,
+details p {
+  overflow-wrap: anywhere;
+}
+.trial span small {
+  display: block;
+  margin-top: 5px;
+  text-transform: none;
+  letter-spacing: normal;
+}
+#undo {
+  margin: 16px;
+}
+mark {
+  background: #ffedaf;
+  color: #242b23;
+}
+@media (max-width: 760px) {
+  .benchmark {
+    grid-template-columns: 1fr;
+  }
+  .trial {
+    gap: 10px;
+  }
+}
+
+header a {
+  white-space: nowrap;
+}
+@media (max-width: 360px) {
+  header {
+    gap: 8px;
+  }
+  header b {
+    font-size: 23px;
+  }
+  header a {
+    font-size: 13px;
+  }
+}
+@media (min-width: 961px) and (min-height: 630px) {
+  aside {
+    position: sticky;
+    top: 92px;
+    min-height: 0;
+    height: calc(100dvh - 92px);
+    overflow-y: auto;
+    padding-top: 38px;
+  }
+}
+
+.notebook {
+  display: inline-flex;
+  margin-top: 22px;
+  font-size: 14px;
+  color: var(--ink);
+  text-underline-offset: 4px;
+}
+@media (max-width: 780px) {
+  .notebook {
+    margin-top: 12px;
+  }
+}
+.archive p {
+  font-size: 15px;
+}
+.archive summary {
+  font-weight: 600;
+}
+.archive dl div {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 4px;
+  border-bottom: 1px solid var(--line);
+  padding: 10px 0;
+}
+.archive dd {
+  margin: 0;
+  font-variant-numeric: tabular-nums;
 }

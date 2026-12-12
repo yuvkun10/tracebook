@@ -1,3 +1,4 @@
+import { archive } from './archive.mjs'
 import { runs } from './runs.mjs'
 import { collection, questions, rank, evaluate, chunks, extract } from './engine.mjs'
 const $ = (s) => document.querySelector(s),
@@ -8,7 +9,8 @@ const safe = (s) =>
     .replaceAll('<', '&lt;')
     .replaceAll('>', '&gt;')
     .replaceAll('"', '&quot;')
-const docs = [...collection],
+const cases = [...questions],
+  docs = [...collection],
   labels = ['Keyword', 'Summary index', 'Rerank']
 let page = 0,
   mode = 2,
@@ -26,6 +28,14 @@ const save = (obj) => {
   a.click()
   setTimeout(() => URL.revokeObjectURL(a.href), 1000)
 }
+function movement(result, i) {
+  const before = result[0].trials[i].position,
+    after = result[2].trials[i].position
+  if (before === after) return before ? 'Same rank' : 'Both missed'
+  if (!before) return 'Hit after reranking'
+  if (!after) return 'Miss after reranking'
+  return after < before ? 'Up ' + (before - after) : 'Down ' + (after - before)
+}
 function paint() {
   const [size, overlap, k] = options()
   $('#length').value = size + ' words'
@@ -38,7 +48,7 @@ function paint() {
   const title = ['Ask the handbook.', 'Measure retrieval.', 'Build your index.'][page]
   const intro = [
     'Trace an answer back to its source. Switch methods to see which passages survive.',
-    'Eight labelled questions, one relevant document each. Imported notes compete with the fixtures.',
+    `${cases.length} labelled questions. Add a question and choose which document should answer it.`,
     'Start with the fictional payments handbook or add plain text. Your additions stay in memory until reload.',
   ][page]
   $('article').innerHTML =
@@ -73,17 +83,62 @@ function paint() {
     return
   }
   if (page === 1) {
-    const result = evaluate(docs, size, overlap, k)
-    panel.innerHTML = `<div class="stats">${result.map((r, i) => `<div>${labels[i]}<strong>${(100 * r.hit).toFixed(1)}%</strong><meter min="0" max="1" value="${r.hit}"></meter>MRR　${r.mrr.toFixed(3)}</div>`).join('')}</div><p>Hit@${k} counts questions with a correct document in the first ${k} distinct results. Mean reciprocal rank rewards earlier matches. A miss scores zero.</p><small>Correct document rank　 /　 Keyword · Summary · Rerank</small>${questions.map(([q], i) => `<button class="trial" data-q="${i}">${q}<code>${result.map((r) => r.trials[i].position || '–').join('　 ')}　↗</code></button>`).join('')}<button class="export">Export evaluation ↓</button>`
-    $('.export').onclick = () => save({ size, overlap, k, labels, result })
+    const result = evaluate(docs, size, overlap, k, cases)
+    panel.innerHTML = `<div class="stats">${result.map((r, i) => `<div>${labels[i]}<strong>${(100 * r.hit).toFixed(1)}%</strong><meter min="0" max="1" value="${r.hit}"></meter>MRR　${r.mrr.toFixed(3)}</div>`).join('')}</div><p>Hit@${k} counts questions with a correct document in the first ${k} distinct results. Mean reciprocal rank rewards earlier matches. A miss scores zero.</p><small>Change from keyword to rerank　 /　 Keyword · Summary · Rerank</small>${cases.map(([q, id], i) => `<button class="trial" data-q="${i}"><span>${safe(q)}<small>${safe(docs.find((d) => d.id === id).title)} · ${movement(result, i)}</small></span><code>${result.map((r) => r.trials[i].position || '–').join('　 ')}　↗</code></button>`).join('')}<button class="export">Export evaluation ↓</button>`
+    panel.querySelector('.stats').insertAdjacentHTML(
+      'beforebegin',
+      `<form class="benchmark">
+ <label>Question<input id="case" required maxlength="180" placeholder="What is the refund window?"></label>
+ <label>Expected source<select id="expected">${docs.map((d) => `<option value="${safe(d.id)}">${safe(d.title)}</option>`).join('')}</select></label>
+ <button>Add question</button></form><p role="status"></p>`,
+    )
+    $('#expected').value = docs.at(-1).id
+    $('.benchmark').onsubmit = (e) => {
+      e.preventDefault()
+      const q = $('#case').value.trim()
+      if (!q || cases.some(([old]) => old.toLowerCase() === q.toLowerCase()) || cases.length >= 24) {
+        $('[role=status]').textContent = 'Enter a unique question. You can add up to 16 questions.'
+        return
+      }
+      cases.push([q, $('#expected').value])
+      paint()
+      const added = all('.trial').at(-1)
+      added.focus({ preventScroll: true })
+      added.scrollIntoView({ block: 'center' })
+    }
+    if (cases.length > questions.length) {
+      $('.export').insertAdjacentHTML('afterend', '<button id="undo">Undo last question</button>')
+      $('#undo').onclick = () => {
+        cases.pop()
+        paint()
+      }
+    }
+    panel.insertAdjacentHTML(
+      'beforeend',
+      `<details class="archive"><summary>Anthropic cookbook results</summary><p>Archived July 2024 Promptfoo runs from the original guide. These use different documents and scoring rules from the Australian example above.</p><dl>${archive.map((row) => `<div><dt>${safe(row.label)} · ${safe(row.model)}</dt><dd>${row.passed} / ${row.total} passed</dd></div>`).join('')}</dl><a href="https://github.com/yuvkun10/tracebook/tree/main/cookbook/retrieval_augmented_generation/evaluation">Evaluation code ↗</a></details>`,
+    )
+    $('.export').onclick = () =>
+      save({ size, overlap, k, labels, result, documents: docs.map(({ id, title }) => ({ id, title })) })
   } else {
     const results = rank(docs, query, mode, size, overlap).slice(0, k)
+    const excerpt = extract(results, query)[0]
+    function highlight(r, i) {
+      if (!excerpt || excerpt.index !== i + 1) return safe(r.body)
+      const offset = r.body.indexOf(excerpt.quote)
+      return (
+        safe(r.body.slice(0, offset)) +
+        '<mark>' +
+        safe(excerpt.quote) +
+        '</mark>' +
+        safe(r.body.slice(offset + excerpt.quote.length))
+      )
+    }
     panel.innerHTML = `<form><input id="query" aria-label="Question" value="${safe(query)}" required maxlength="250"><button>Retrieve →</button></form><div class="suggest">Try <button data-q="3">Exports</button><button data-q="4">Reconciliation</button><button data-q="0">Refunds</button></div>
  <div class="methods">${labels.map((t, i) => `<button aria-pressed="${i === mode}">${t}</button>`).join('')}</div>
  <p>${['BM25 ranks title and passage by term frequency and rarity.', 'Add a short topic summary to the first passage of each document.', 'Retrieve with summaries, then reward matching words and adjacent pairs in the top 12 passages.'][mode]}</p>
  <div class="answer"><small>Extractive answer　 /　 ${results.length} passages</small>${
    results.length
-     ? extract(results, query)
+     ? [excerpt]
          .map(
            (x) =>
              `<blockquote>${safe(x.quote)} <button data-ref="${x.index}">[${x.index}]</button></blockquote>`,
@@ -91,7 +146,7 @@ function paint() {
          .join('')
      : '<p>No matching evidence. Try another question or import a note.</p>'
  }</div>
- ${results.map((r, i) => `<details id="ref${i + 1}"><summary>[${i + 1}]　${safe(r.title)} <code>${r.score.toFixed(2)}</code></summary><small>Words ${r.offset + 1}–${r.offset + r.body.split(/\s+/).length} · BM25 ${r.bm.toFixed(2)}</small><p>${safe(r.body)}</p><i>${safe(r.text)}</i></details>`).join('')}<button class="export">Evaluate all methods →</button>`
+ ${results.map((r, i) => `<details id="ref${i + 1}"><summary>[${i + 1}]　${safe(r.title)} <code>${r.score.toFixed(2)}</code></summary><small>Words ${r.offset + 1}–${r.offset + r.body.split(/\s+/).length} · BM25 ${r.bm.toFixed(2)}</small><p>${highlight(r, i)}</p><i>${safe(r.summary)}</i></details>`).join('')}<button class="export">Evaluate all methods →</button>`
     $('form').onsubmit = (e) => {
       e.preventDefault()
       query = $('#query').value.trim()
@@ -144,7 +199,7 @@ function paint() {
   all('[data-q]').forEach(
     (b) =>
       (b.onclick = () => {
-        query = questions[+b.dataset.q][0]
+        query = cases[+b.dataset.q][0]
         go(0)
       }),
   )

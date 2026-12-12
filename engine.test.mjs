@@ -35,3 +35,35 @@ test('each generated answer has the same evidence as the default lab', () => {
     assert.ok(run.answer.length > 0)
   }
 })
+
+test('quoted evidence cannot continue outside the retrieved window', () => {
+  const document = {
+    id: 'tram',
+    title: 'Transit',
+    summary: 'Transit',
+    text: 'The tram stops here and then continues to Docklands.',
+  }
+  const results = rank([document], 'tram', 0, 4, 0)
+  assert.equal(extract(results, 'tram')[0].quote, 'The tram stops here')
+  for (const [q] of questions) {
+    const rows = rank(collection, q, 2, 16, 0)
+    for (const x of extract(rows, q)) assert.ok(rows[x.index - 1].body.includes(x.quote))
+  }
+})
+test('a custom benchmark distinguishes misses from a hit on an imported document', () => {
+  const docs = [
+    ...collection,
+    { id: 'tram', title: 'Transit', summary: 'Trams', text: 'Take the tram to Docklands.' },
+  ]
+  for (const score of evaluate(docs, 32, 8, 3, [
+    ['Docklands', 'tram'],
+    ['unfindable', 'tram'],
+  ])) {
+    assert.equal(score.hit, 0.5)
+    assert.equal(score.mrr, 0.5)
+    assert.deepEqual(
+      score.trials.map((t) => t.position),
+      [1, 0],
+    )
+  }
+})

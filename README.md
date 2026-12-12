@@ -12,13 +12,13 @@ Run `python3 -m http.server 8080 --bind 127.0.0.1` and visit [localhost](http://
 
 ## Recipe 2 • Change the index
 
-Switch to **Summary index**. The first passage of each fixture now includes a short manually authored description in the ranking index. Imported files use the opening sentence. **Rerank** adds passage-level term coverage and adjacent matches to the best twelve BM25 candidates. Open a citation to see the indexed window and full source. The browser extracts a sentence from the source document and never calls a model.
+Switch to **Summary index**. The first passage of each fixture now includes a short manually authored description in the ranking index. Imported files use the opening sentence. **Rerank** adds passage-level term coverage and adjacent matches to the best twelve BM25 candidates. Open a citation to see the highlighted quote inside its passage. The browser only extracts text within the retrieved window. The collection tab shows the full source.
 
 In **Collection**, add a plain text document with similar keywords. Try shorter passages or more overlap. Imported documents only live until reload.
 
 ## Recipe 3 • Measure the trade-off
 
-Open **Evaluate** and export the JSON. Hit@k measures how often the expected document appears in the first k distinct results. MRR@k averages its reciprocal rank, with zero for misses. Reranking can hurt. The eight fixtures and their summaries share vocabulary by design, so these results demonstrate the method only. They do not measure answer quality. Use a larger held-out dataset for a meaningful benchmark.
+Open **Evaluate** and add your own test question. Choose the expected source, inspect the rank changes and click a row to reproduce the search. Export JSON to keep the scores, questions and source names before reloading. Hit@k measures how often the expected document appears in the first k distinct results. MRR@k averages its reciprocal rank, with zero for misses. Reranking can hurt. The eight fixtures and their summaries share vocabulary by design, so these results demonstrate the method only. They do not measure answer quality. Use a larger held-out dataset for a meaningful benchmark.
 
 ## Reproduce the saved generation experiment
 
@@ -37,4 +37,8 @@ TRACEBOOK_MODEL=llama3.2 node cookbook.mjs "How do I reconcile a batch?"
 
 Pass local text file paths after the question to replace the sample corpus. Only the chosen excerpts, filenames and question are sent to the loopback server. The citation check validates reference numbers. Verify the actual claims against the sources.
 
-Inspired by [Anthropic's retrieval guide](https://platform.claude.com/cookbook/capabilities-retrieval-augmented-generation-guide). This implementation uses local lexical scoring and its own synthetic data. To contribute a ranking technique, add it to `engine.mjs` and include a counterexample in the tests. MIT.
+## Reproduce the archive
+
+[Anthropic’s original guide](cookbook/retrieval_augmented_generation/guide.ipynb), data and evaluation code are included from [claude-cookbooks at 5484c26](https://github.com/anthropics/claude-cookbooks/tree/5484c267fba9131143ec5490643ad424faba18b4) under its [MIT licence](cookbook/LICENSE). Run `node build-archive.mjs` to regenerate the browser summary from the published retrieval and end-to-end results. The archive is historical. It does not measure a new model run. Running the original notebook separately can require paid services.
+
+The interactive Australian example uses local lexical ranking and synthetic data. To contribute a technique, add it to `engine.mjs` and include a counterexample in the tests. MIT.
