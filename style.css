@@ -263,31 +263,18 @@ p {
     min-height: 0;
   }
   aside small,
-  header span,
-  #reset {
+  header span {
     display: none;
   }
-  nav,
-  .params {
-    display: flex;
-    flex-direction: row;
-    justify-content: space-between;
-    gap: 10px;
-    margin: 0;
-  }
-  nav button {
-    font-size: 13px;
-    padding: 8px 4px;
-  }
-  label {
-    min-width: 0;
-    font-size: 12px;
-    margin: 15px 0 0;
-  }
-  output {
-    float: none;
-    display: block;
-  }
+  nav { display:grid;grid-template-columns:repeat(3,1fr);gap:4px;margin:0 0 10px }
+  nav button {font-size:13px;min-height:42px;padding:6px 2px;text-align:center}
+  .params {display:grid;gap:10px;margin:6px 0}
+  .params label {margin:0}
+  .params input {margin:8px 0}
+  .params #reset {justify-self:start;min-height:36px}
+  .tuning {border-block:1px solid var(--line)}
+  .tuning summary {font-size:14px;padding:12px 0}
+  .tuning:not([open]) + .notebook {display:none}
   article {
     padding-top: 4px;
   }
@@ -377,9 +364,9 @@ html {
 @media (min-width: 781px) {
   aside {
     position: sticky;
-    top: 74px;
+    top: 76px;
     align-self: start;
-    height: calc(100dvh - 74px);
+    height: calc(100dvh - 76px);
     min-height: 0;
     overflow: auto;
     padding-top: 36px;
@@ -397,6 +384,7 @@ html {
   header,
   aside {
     position: static;
+    height:auto;
   }
 }
 
@@ -470,17 +458,6 @@ header a {
     font-size: 13px;
   }
 }
-@media (min-width: 961px) and (min-height: 630px) {
-  aside {
-    position: sticky;
-    top: 92px;
-    min-height: 0;
-    height: calc(100dvh - 92px);
-    overflow-y: auto;
-    padding-top: 38px;
-  }
-}
-
 .notebook {
   display: inline-flex;
   margin-top: 22px;
@@ -511,3 +488,10 @@ header a {
   margin: 0;
   font-variant-numeric: tabular-nums;
 }
+
+.tuning > summary {font-weight:600;color:var(--ink);cursor:pointer}
+.tuning > summary::marker {color:var(--ink)}
+@media(min-width:781px){.tuning>summary{font-size:13px}}
+@media(max-width:360px){nav button{font-size:12px}}
+button:focus-visible,summary:focus-visible,a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
+@media(prefers-reduced-motion:reduce){button{transition:none}button:active{transform:none}}

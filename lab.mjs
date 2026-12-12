@@ -16,6 +16,7 @@ let page = 0,
   mode = 2,
   query = questions[0][0]
 const go = (n) => {
+  if(n===page) return
   page = n
   paint()
   window.scrollTo(0, 0)
@@ -36,13 +37,20 @@ function movement(result, i) {
   if (!after) return 'Miss after reranking'
   return after < before ? 'Up ' + (before - after) : 'Down ' + (after - before)
 }
+const compact=matchMedia('(max-width:780px)')
+const sizePanel=()=>{$('.tuning').open=!compact.matches}
+sizePanel()
+compact.addEventListener('change',sizePanel)
 function paint() {
+  // Preserve the draft and the file input when tuning the index.
+  const previous=['#query','#case','#expected','input[type=file]'].map(selector=>[selector,$(selector)])
   const [size, overlap, k] = options()
   $('#length').value = size + ' words'
   $('#overlap').value = overlap
   $('#top').value = k
   all('nav button').forEach((b, i) => {
     b.classList.toggle('active', page === i)
+    b.setAttribute('aria-current',i===page?'page':'false')
     b.onclick = () => go(i)
   })
   const title = ['Ask the handbook.', 'Measure retrieval.', 'Build your index.'][page]
@@ -157,6 +165,7 @@ function paint() {
         (b.onclick = () => {
           mode = i
           paint()
+          all('.methods button')[i]?.focus({preventScroll:true})
         }),
     )
     all('[data-ref]').forEach(
@@ -196,11 +205,21 @@ function paint() {
     }
     $('.export').onclick = () => go(1)
   }
+  for(const [selector,before] of previous){
+    const after=$(selector)
+    if(!after||!before) continue
+    if(before.type==='file'&&before.files?.length)after.files=before.files
+    if(selector==='#query'&&before.value!==before.defaultValue&&before.defaultValue===query)after.value=before.value
+    if(selector==='#case'&&cases.length===Number(before.dataset.count))after.value=before.value
+    if(selector==='#expected'&&[...after.options].some(o=>o.value===before.value))after.value=before.value
+  }
+  if($('#case'))$('#case').dataset.count=String(cases.length)
   all('[data-q]').forEach(
     (b) =>
       (b.onclick = () => {
         query = cases[+b.dataset.q][0]
-        go(0)
+        if(page === 0) paint()
+        else go(0)
       }),
   )
 }
